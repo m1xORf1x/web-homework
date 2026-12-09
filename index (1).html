@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Персональная страница студента МИЭМ НИУ ВШЭ">
+    <title>Я — студент ВШЭ</title>
+    <link rel="icon" href="study.svg" type="image/svg+xml">
+</head>
+<body>
+    <header id="top">
+        <h1>Я — студент ВШЭ</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="feedback.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <div class="content">
+            <section id="about">
+                <h2>Обо мне</h2>
+                <article>
+                    <h3>Моя учёба</h3>
+                    <p>Меня зовут <strong>Михаил</strong>. Я учусь на <b>4 курсе</b> Московского института электроники и математики (<abbr title="Московский институт электроники и математики">МИЭМ</abbr>) НИУ ВШЭ.</p>
+                    <p>Я поступил в университет в <time datetime="2022">2022 году</time>. Больше всего меня интересуют <mark>анализ данных</mark> и программирование. Мне нравится применять знания на практике.</p>
+                    <figure>
+                        <img src="study.svg" width="480" alt="Схема: данные, программирование, анализ">
+                        <figcaption>Направления, которые мне интересны.</figcaption>
+                    </figure>
+                </article>
+            </section>
+            <section id="study">
+                <h2>Учебные дисциплины</h2>
+                <p>Некоторые предметы, которые я изучаю в университете:</p>
+                <table>
+                    <caption>Примеры дисциплин</caption>
+                    <colgroup>
+                        <col>
+                        <col>
+                    </colgroup>
+                    <thead>
+                        <tr><th scope="col">Дисциплина</th><th scope="col">Содержание</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Веб-программирование</td><td>HTML, CSS и JavaScript</td></tr>
+                        <tr><td>Стохастические процессы</td><td>Модели случайных процессов</td></tr>
+                        <tr><td>Программирование на Python</td><td>Решение вычислительных задач</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><td colspan="2">Всего: <data value="3">3 дисциплины</data></td></tr>
+                    </tfoot>
+                </table>
+                <h3>Как я выполняю задания</h3>
+                <ol>
+                    <li>Изучаю условие и материалы занятия.</li>
+                    <li>Выполняю задание и проверяю результат.</li>
+                    <li>Загружаю работу в Smart LMS.</li>
+                </ol>
+            </section>
+            <section id="interests">
+                <h2>Мои интересы</h2>
+                <ul>
+                    <li>Анализ данных и статистика</li>
+                    <li>Программирование</li>
+                    <li>Базы данных</li>
+                </ul>
+                <h3>Инструменты</h3>
+                <dl>
+                    <dt><i>Python</i></dt>
+                    <dd>Язык программирования, который я использую для анализа данных.</dd>
+                    <dt>SQL</dt>
+                    <dd>Язык запросов к базам данных.</dd>
+                </dl>
+                <p>Например, с помощью запроса <code>SELECT COUNT(*) FROM students;</code> можно посчитать количество записей в таблице студентов.</p>
+                <details>
+                    <summary>Планы после университета</summary>
+                    <p>Хочу работать в области <span class="interest">аналитики данных</span> и развивать навыки программирования. Для меня <em>важна практическая работа с данными</em>.</p>
+                </details>
+            </section>
+        </div>
+        <aside>
+            <h2>Полезные ссылки</h2>
+            <ul>
+                <li><a href="https://www.hse.ru/">Сайт НИУ ВШЭ</a></li>
+                <li><a href="https://miem.hse.ru/">Сайт МИЭМ</a></li>
+                <li><a href="https://edu.hse.ru/">Smart LMS</a></li>
+            </ul>
+            <p>Есть вопросы? <a href="feedback.html">Оставьте сообщение</a> на странице обратной связи.</p>
+        </aside>
+    </main>
+    <hr>
+    <footer>
+        <address>Михаил, студент МИЭМ НИУ ВШЭ<br>Москва</address>
+        <p>2026. Учебный сайт.</p>
+        <p><a href="#top">В начало страницы</a></p>
+    </footer>
+</body>
+</html>

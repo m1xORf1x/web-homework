@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь</title>
+    <link rel="icon" href="study.svg" type="image/svg+xml">
+</head>
+<body>
+    <header id="top">
+        <h1>Обратная связь</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="feedback.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Написать автору сайта</h2>
+            <p>Здесь можно задать вопрос об учёбе или оставить отзыв о сайте.</p>
+            <p><strong>Форма учебная:</strong> сообщения не сохраняются и не отправляются автору.</p>
+            <form id="feedback" action="feedback.html#form-end" method="get">
+                <input type="hidden" name="form" value="feedback">
+                <fieldset>
+                    <legend>Контактная информация</legend>
+                    <p>
+                        <label for="name">Имя:</label><br>
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </p>
+                    <p>
+                        <label for="email">Электронная почта:</label><br>
+                        <input type="email" id="email" placeholder="example@mail.ru" required>
+                    </p>
+                    <p>
+                        <label for="phone">Телефон (необязательно):</label><br>
+                        <input type="tel" id="phone">
+                    </p>
+                    <p>
+                        <label for="website">Ссылка на портфолио (необязательно):</label><br>
+                        <input type="url" id="website">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Об учёбе</legend>
+                    <p>Вы студент ВШЭ?</p>
+                    <label><input type="radio" name="student" value="yes"> Да</label>
+                    <label><input type="radio" name="student" value="no"> Нет</label>
+                    <p>
+                        <label for="year">Курс (если учитесь):</label>
+                        <input type="number" id="year" name="year" min="1" max="6">
+                    </p>
+                    <p>
+                        <label for="subject">Интересующая дисциплина:</label><br>
+                        <input type="search" id="subject" list="subjects">
+                        <datalist id="subjects">
+                            <option value="Веб-программирование"></option>
+                            <option value="Стохастические процессы"></option>
+                            <option value="Python"></option>
+                        </datalist>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Обращение</legend>
+                    <p>
+                        <label for="topic">Тема:</label><br>
+                        <select id="topic" name="topic" required>
+                            <option value="">Выберите тему</option>
+                            <optgroup label="Учёба">
+                                <option value="courses">Учебные дисциплины</option>
+                                <option value="projects">Учебные проекты</option>
+                            </optgroup>
+                            <optgroup label="Другое">
+                                <option value="site">Отзыв о сайте</option>
+                                <option value="other">Другой вопрос</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Сообщение:</label><br>
+                        <textarea id="message" rows="5" cols="35" required></textarea>
+                    </p>
+                    <p>
+                        <label for="date">Удобная дата ответа:</label>
+                        <input type="date" id="date">
+                        <label for="time">Время:</label>
+                        <input type="time" id="time">
+                    </p>
+                    <p>
+                        <label for="file">Вложение (только для демонстрации):</label><br>
+                        <input type="file" id="file">
+                    </p>
+                    <p>
+                        <label for="rating">Оценка сайта:</label><br>
+                        1 <input type="range" id="rating" name="rating" min="1" max="10" value="5"> 10
+                    </p>
+                </fieldset>
+                <p><label><input type="checkbox" required> Я понимаю, что форма учебная.</label></p>
+                <p>
+                    <button type="submit">Отправить</button>
+                    <input type="reset" value="Очистить">
+                </p>
+            </form>
+            <p id="form-end"><small>При отправке проверяются обязательные поля. Контактные данные, текст и вложение не передаются.</small></p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <address>Михаил, студент МИЭМ НИУ ВШЭ<br>Москва</address>
+        <p>2026. Учебный сайт.</p>
+        <p><a href="#top">В начало страницы</a></p>
+    </footer>
+</body>
+</html>
