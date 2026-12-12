@@ -1,0 +1,220 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #edf2f7;
+    color: #263545;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header, footer {
+    background: #193b63;
+    color: white;
+    padding: 20px 5%;
+}
+
+h1, h2, h3 {
+    line-height: 1.25;
+}
+
+header h1 {
+    margin: 0 0 16px;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 8px 14px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #a6bdd8;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #345b86;
+}
+
+nav a.active {
+    background-color: white;
+    color: #193b63 !important;
+    font-weight: bold;
+}
+
+hr {
+    display: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+.home-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+section, aside {
+    background-color: white;
+    border: 1px solid #d5dfe9;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+section > h2, aside > h2 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #dce7f5;
+    color: #193b63;
+    font-size: 23px;
+}
+
+h3 {
+    color: #345b86;
+    font-size: 18px;
+}
+
+aside {
+    width: 250px;
+    flex-shrink: 0;
+    position: relative;
+    padding-top: 24px;
+}
+
+aside::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 16px;
+    right: 16px;
+    height: 4px;
+    background-color: #345b86;
+}
+
+main a:link, main a:visited {
+    color: #24568b;
+}
+
+main a:hover {
+    color: #193b63;
+    text-decoration: none;
+}
+
+main ul { list-style-type: square; }
+main ol { list-style-type: decimal; }
+main li + li { margin-top: 4px; }
+
+figure { margin: 18px 0; }
+figure img { max-width: 100%; height: auto; }
+figcaption { color: #526579; font-size: 14px; }
+mark { background-color: #fff0b0; padding: 1px 3px; }
+.interest { font-weight: bold; }
+.intro::first-letter { font-size: 120%; font-weight: bold; }
+
+#study table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+table caption { font-weight: bold; margin-bottom: 8px; }
+th, td { padding: 9px; border: 1px solid #d5dfe9; text-align: left; }
+thead { background: #dce7f5; }
+tbody tr:nth-child(even) { background-color: #f3f6fa; }
+tfoot { font-style: italic; background-color: #edf2f7; }
+
+code {
+    background-color: #edf2f7;
+    padding: 2px 4px;
+    overflow-wrap: anywhere;
+}
+
+details { background-color: #f3f6fa; padding: 12px; border-radius: 4px; }
+summary { cursor: pointer; font-weight: bold; }
+
+.feedback-layout { max-width: 850px; }
+.notice { background-color: #edf2f7; border-left: 4px solid #345b86; padding: 10px; }
+
+fieldset {
+    border: 1px solid #b6c3d6;
+    border-radius: 5px;
+    padding: 12px 16px;
+    margin: 18px 0;
+    min-width: 0;
+}
+
+legend { color: #193b63; font-weight: bold; padding: 0 6px; }
+fieldset p { margin: 12px 0; }
+
+input, select, textarea, button { font: inherit; max-width: 100%; }
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="url"], input[type="search"], select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #a6b6c8;
+    border-radius: 4px;
+    background-color: white;
+}
+
+input[type="date"], input[type="time"], input[type="number"] {
+    padding: 5px;
+    border: 1px solid #a6b6c8;
+    border-radius: 4px;
+}
+
+input[type="number"] { width: 80px; }
+input[type="file"] { margin-top: 4px; }
+textarea { resize: vertical; }
+input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible {
+    outline: 2px solid #5685b8;
+    outline-offset: 2px;
+}
+
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+button, input[type="reset"] {
+    padding: 9px 16px;
+    border: 1px solid #345b86;
+    border-radius: 4px;
+    background-color: #345b86;
+    color: white;
+    cursor: pointer;
+}
+input[type="reset"] { background-color: white; color: #193b63; }
+button:hover, input[type="reset"]:hover { opacity: 0.85; }
+
+footer { font-size: 14px; }
+footer p { margin: 8px 0; }
+footer a { color: #e0edff; }
+
+@media (max-width: 760px) {
+    .home-layout { flex-direction: column; }
+    .content, aside { width: 100%; }
+    main { padding: 0 12px; margin: 16px auto; }
+    section, aside { padding: 14px; }
+    header h1 { font-size: 25px; }
+    th, td { padding: 5px; }
+    #study table { font-size: 13px; }
+}

@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Обратная связь</title>
     <link rel="icon" href="study.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #feedback { max-width: 720px; margin: 0 auto; }
+        #form-end { color: #435b78; }
+    </style>
 </head>
 <body>
     <header id="top">
@@ -12,16 +17,16 @@
         <nav>
             <ul>
                 <li><a href="index.html">Главная</a></li>
-                <li><a href="feedback.html">Обратная связь</a></li>
+                <li><a href="feedback.html" class="active" aria-current="page">Обратная связь</a></li>
             </ul>
         </nav>
     </header>
     <hr>
-    <main>
+    <main class="feedback-layout">
         <section>
             <h2>Написать автору сайта</h2>
             <p>Здесь можно задать вопрос об учёбе или оставить отзыв о сайте.</p>
-            <p><strong>Форма учебная:</strong> сообщения не сохраняются и не отправляются автору.</p>
+            <p class="notice" style="font-size: 14px;"><strong>Форма учебная:</strong> сообщения не сохраняются и не отправляются автору.</p>
             <form id="feedback" action="feedback.html#form-end" method="get">
                 <input type="hidden" name="form" value="feedback">
                 <fieldset>
@@ -98,7 +103,7 @@
                     </p>
                 </fieldset>
                 <p><label><input type="checkbox" required> Я понимаю, что форма учебная.</label></p>
-                <p>
+                <p class="buttons" style="margin-top: 20px;">
                     <button type="submit">Отправить</button>
                     <input type="reset" value="Очистить">
                 </p>

@@ -6,27 +6,32 @@
     <meta name="description" content="Персональная страница студента МИЭМ НИУ ВШЭ">
     <title>Я — студент ВШЭ</title>
     <link rel="icon" href="study.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #study caption { color: #435b78; }
+        #interests dt { font-weight: bold; }
+    </style>
 </head>
 <body>
     <header id="top">
         <h1>Я — студент ВШЭ</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Главная</a></li>
                 <li><a href="feedback.html">Обратная связь</a></li>
             </ul>
         </nav>
     </header>
     <hr>
-    <main>
+    <main class="home-layout">
         <div class="content">
             <section id="about">
                 <h2>Обо мне</h2>
                 <article>
                     <h3>Моя учёба</h3>
                     <p>Меня зовут <strong>Михаил</strong>. Я учусь на <b>4 курсе</b> Московского института электроники и математики (<abbr title="Московский институт электроники и математики">МИЭМ</abbr>) НИУ ВШЭ.</p>
-                    <p>Я поступил в университет в <time datetime="2022">2022 году</time>. Больше всего меня интересуют <mark>анализ данных</mark> и программирование. Мне нравится применять знания на практике.</p>
-                    <figure>
+                    <p class="intro">Я поступил в университет в <time datetime="2022">2022 году</time>. Больше всего меня интересуют <mark>анализ данных</mark> и программирование. Мне нравится применять знания на практике.</p>
+                    <figure style="text-align: center;">
                         <img src="study.svg" width="480" alt="Схема: данные, программирование, анализ">
                         <figcaption>Направления, которые мне интересны.</figcaption>
                     </figure>
@@ -74,7 +79,7 @@
                     <dt>SQL</dt>
                     <dd>Язык запросов к базам данных.</dd>
                 </dl>
-                <p>Например, с помощью запроса <code>SELECT COUNT(*) FROM students;</code> можно посчитать количество записей в таблице студентов.</p>
+                <p style="margin-bottom: 20px;">Например, с помощью запроса <code>SELECT COUNT(*) FROM students;</code> можно посчитать количество записей в таблице студентов.</p>
                 <details>
                     <summary>Планы после университета</summary>
                     <p>Хочу работать в области <span class="interest">аналитики данных</span> и развивать навыки программирования. Для меня <em>важна практическая работа с данными</em>.</p>
