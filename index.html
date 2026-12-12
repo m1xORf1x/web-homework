@@ -6,11 +6,16 @@
     <meta name="description" content="Персональная страница студента МИЭМ НИУ ВШЭ">
     <title>Я — студент ВШЭ</title>
     <link rel="icon" href="study.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <link rel="stylesheet" href="style.css">
     <style>
         #study caption { color: #435b78; }
         #interests dt { font-weight: bold; }
     </style>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header id="top">
@@ -19,6 +24,8 @@
             <ul>
                 <li><a href="index.html" class="active" aria-current="page">Главная</a></li>
                 <li><a href="feedback.html">Обратная связь</a></li>
+                <li><a href="#location">Карта</a></li>
+                <li><a href="#chat">Чат</a></li>
             </ul>
         </nav>
     </header>
@@ -84,6 +91,31 @@
                     <summary>Планы после университета</summary>
                     <p>Хочу работать в области <span class="interest">аналитики данных</span> и развивать навыки программирования. Для меня <em>важна практическая работа с данными</em>.</p>
                 </details>
+            </section>
+            <section id="location">
+                <h2>Где я учусь</h2>
+                <p>МИЭМ НИУ ВШЭ, Москва, ул. Таллинская, 34.</p>
+                <div id="map" aria-label="Карта расположения МИЭМ"></div>
+                <p id="map-status" role="status" hidden></p>
+            </section>
+            <section id="chat">
+                <h2>Чат с автором</h2>
+                <p>Учебный чат: ответы выбираются автоматически, сообщения и записи не отправляются на сервер.</p>
+                <div id="chat-messages" role="log" aria-label="Сообщения чата" aria-live="polite">
+                    <p class="chat-message author-message"><strong>Михаил (бот): </strong>Привет! Можешь спросить меня об учёбе, МИЭМ или программировании.</p>
+                </div>
+                <form id="chat-form">
+                    <label for="chat-text">Сообщение:</label>
+                    <div class="chat-input">
+                        <input type="text" id="chat-text" placeholder="Например: что ты изучаешь?" required maxlength="500">
+                        <button type="submit">Отправить</button>
+                    </div>
+                </form>
+                <div class="buttons voice-buttons">
+                    <button type="button" id="record-start">Записать голосовое</button>
+                    <button type="button" id="record-stop" disabled>Остановить и отправить</button>
+                </div>
+                <p id="record-status" role="status">Для записи разрешите доступ к микрофону.</p>
             </section>
         </div>
         <aside>
